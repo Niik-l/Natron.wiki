@@ -16,8 +16,9 @@ Builds: [Releases](https://github.com/Niik-l/Natron/releases) · Problems: [Issu
 | [[Channel|Channel]] | 1 available |
 | [[Transform|Transform]] | 2 available |
 | [[Color|Color]] | 3 available |
+| [[Filter|Filter]] | 1 available |
 | [[Matchmove|Matchmove]] | 2 available |
 
-**71 nodes available** in the current release builds.
+**72 nodes available** in the current release builds.
 
 _Generated from NODE_REGISTRY.md; updated together with it when nodes change._
