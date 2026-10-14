@@ -1,9 +1,10 @@
 # Filter
 
-Full notes: [NODE_REGISTRY.md → Filter](https://github.com/Niik-l/Natron/blob/RB-2.6/NODE_REGISTRY.md#filter-1-node)
+Full notes: [NODE_REGISTRY.md → Filter](https://github.com/Niik-l/Natron/blob/RB-2.6/NODE_REGISTRY.md#filter-2-nodes)
 
 | Node | Status | What it does |
 |---|---|---|
-| **PatchFill** | Available | Paint-out by lattice fill: input 0 Source, input 1 Mask (a Roto shape; host mask-channel selector). The mask's bounding box is split into Lattice Rows x Columns cells … |
+| **PatchFill** | Available | Paint-out node. Fill Method Lattice (smooth ramp, below) or Stretch (2026-10-14: every fill pixel marches along Stretch Direction both ways until it leaves the grown shape, averages a Sample Band of clean pixels there and crossfades the two sides by distance … |
+| **ContentFill** | Available | Content-aware fill, classical PatchMatch image completion (Barnes 2009, the pre-AI Photoshop method; no model). Inputs Source / Mask (hole) / Sample (optional mask of where patches may be borrowed from, the user's "grids"). … |
 
 _Status: **Available** = in the release builds; **Not in the build** = source exists but the node is not registered; **Retired** = replaced, kept so old projects load._
