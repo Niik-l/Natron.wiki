@@ -12,13 +12,13 @@ Builds: [Releases](https://github.com/Niik-l/Natron/releases) · Problems: [Issu
 | [[Materials|Materials]] | 3 available |
 | [[Deep Compositing|Deep-Compositing]] | 17 available |
 | [[Deep Compositing (not yet in the build)|Deep-Compositing-Unreleased]] | 1 available (code present, not offered in the build yet) |
-| [[Particles|Particles]] | 18 available |
+| [[Particles|Particles]] | 19 available |
 | [[Channel|Channel]] | 1 available |
 | [[Transform|Transform]] | 2 available |
 | [[Color|Color]] | 3 available |
 | [[Filter|Filter]] | 2 available |
 | [[Matchmove|Matchmove]] | 2 available |
 
-**73 nodes available** in the current release builds.
+**74 nodes available** in the current release builds.
 
 _Generated from NODE_REGISTRY.md; updated together with it when nodes change._
