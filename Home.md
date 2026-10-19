@@ -6,7 +6,7 @@ Builds: [Releases](https://github.com/Niik-l/Natron/releases) · Problems: [Issu
 
 | Category | Nodes |
 |---|---|
-| [[3D Geometry|3D-Geometry]] | 11 available |
+| [[3D Geometry|3D-Geometry]] | 12 available |
 | [[3D Scene & Render|3D-Scene-and-Render]] | 9 available |
 | [[Camera & Lighting|Camera-and-Lighting]] | 4 available |
 | [[Materials|Materials]] | 3 available |
@@ -19,6 +19,6 @@ Builds: [Releases](https://github.com/Niik-l/Natron/releases) · Problems: [Issu
 | [[Filter|Filter]] | 2 available |
 | [[Matchmove|Matchmove]] | 2 available |
 
-**74 nodes available** in the current release builds.
+**75 nodes available** in the current release builds.
 
 _Generated from NODE_REGISTRY.md; updated together with it when nodes change._
