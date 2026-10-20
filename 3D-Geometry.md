@@ -15,6 +15,6 @@ Full notes: [NODE_REGISTRY.md → 3D Geometry](https://github.com/Niik-l/Natron/
 | **ReadAlembicArchive** | Available | Multi-mesh Alembic archive loader — reads full scene hierarchies, builds per-entry world transforms from the archive chain. Supports animated xforms + animated deforming vertex meshes per entry. … |
 | **ReadVDB** | Available | OpenVDB volume loader. PrincipledVolume fire rendering via Cycles (density/temperature/flame grids, absorption, remap curves); also a volume source for FastVolumeRender (real-time GPU preview) and ScanlineRender. Animated sequences with frame padding. … |
 | **Group3D** | Available | Groups up to 8 3D objects under one transform (Translate / Rotate / Scale / Uniform Scale, turning around Pivot X/Y/Z; Enable Transform off by default … |
-| **TransformGeo** | Available | Nuke TransformGeo (2026-10-19): the one-object form of Group3D (same class, getNumChildInputs() = 1, Enable Transform on by default). Inputs geo (any 3D node or a whole Group3D / Scene3D branch) + axis (optional parent transform, see Group3D). … |
+| **Transform3D** | Available | Nuke TransformGeo (2026-10-19): the one-object form of Group3D (same class, getNumChildInputs() = 1, Enable Transform on by default). Inputs geo (any 3D node or a whole Group3D / Scene3D branch) + axis (optional parent transform, see Group3D). … |
 
 _Status: **Available** = in the release builds; **Not in the build** = source exists but the node is not registered; **Retired** = replaced, kept so old projects load._
