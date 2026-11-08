@@ -19,7 +19,8 @@ Builds: [Releases](https://github.com/Niik-l/Natron/releases) · Problems: [Issu
 | [[Filter|Filter]] | 3 available |
 | [[Keyer|Keyer]] | 1 available |
 | [[Matchmove|Matchmove]] | 2 available |
+| [[VR / 360|VR---360]] | 7 available |
 
-**77 nodes available** in the current release builds.
+**84 nodes available** in the current release builds.
 
 _Generated from NODE_REGISTRY.md; updated together with it when nodes change._
