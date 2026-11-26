@@ -1,6 +1,6 @@
 # 3D Geometry
 
-Full notes: [NODE_REGISTRY.md → 3D Geometry](https://github.com/Niik-l/Natron/blob/RB-2.6/NODE_REGISTRY.md#3d-geometry-10-nodes)
+Full notes: [NODE_REGISTRY.md → 3D Geometry](https://github.com/Niik-l/Natron/blob/RB-2.6/NODE_REGISTRY.md#3d-geometry-14-nodes)
 
 | Node | Status | What it does |
 |---|---|---|
@@ -9,6 +9,7 @@ Full notes: [NODE_REGISTRY.md → 3D Geometry](https://github.com/Niik-l/Natron/
 | **Cube3D** | Available | 24-vertex cube with per-face UVs. Uniform Scale knob (multiplies all axes on top of the per-axis Scale). Subdivision (Cycles) group (2026-10-13): Subdivide / Type / Dicing Rate / Max Level … |
 | **Path3D** | Available | Camera rail (2026-09-16): a Catmull-Rom curve through control points placed and dragged in the 3D viewport (click a point of the selected node, move it with the gizmo; Add / Delete Point, Closed). … |
 | **GeoBuilder** | Available | 2D grids drawn corner-to-corner in the viewer over the plate (Add Grid + 4 clicks; draggable corners; Rows/Columns), projected through the cam input onto a chosen plane (Ground XZ / Front XY / Side YZ / Facing camera, + Offset) on the frame they were drawn … |
+| **MaskToGeo** | Available | Mask shapes -> 3D mesh (derived from the same idea as Nuke's ModelBuilder; companion of ReadMask, also takes any Roto / RotoPaint). … |
 | **Zap3D** | Available | Procedural lightning bolt as 3D geometry (2026-10-09): the Nik Kit Zap bolt (midpoint displacement, branching, Wiggle, Restrike, Flicker, Progress, tip taper, Bolt Variation) between Start/End knobs or the from / to inputs (any node with Translate knobs … |
 | **Cylinder3D** | Available | Tessellated cylinder with caps. Uniform Scale knob (multiplies all axes on top of the per-axis Scale). Subdivision (Cycles) group (2026-10-13): Subdivide / Type / Dicing Rate / Max Level, render-time adaptive dicing for true displacement (see Card3D). |
 | **ReadGeo** | Available | Multi-format mesh loader: .glb/.gltf (glTF 2.0 via vendored cgltf, MIT), .fbx (binary + ASCII via vendored ufbx, MIT/public-domain … |
